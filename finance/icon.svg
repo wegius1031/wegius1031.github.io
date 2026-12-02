@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"><rect width="192" height="192" rx="44" fill="#245448"/><text x="96" y="126" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="600" font-size="105">W</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="11" fill="#102642"/>
+  <g fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(4 4)">
+    <path d="M4 12.5 11.7 28 20 12.5 28.3 28 36 12.5"/>
+    <path d="m7.4 9.2 4.4 8.9m4.1 8.2 4.1-7.8 4.1 7.8m4.2-8.2 4.3-8.9"/>
+  </g>
+</svg>
